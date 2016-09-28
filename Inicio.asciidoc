@@ -12,3 +12,14 @@ Si eres nuevo y deseas unirte a nuestra comunidad, ingresa al siguiente link:
 
 * https://mozillahonduras.github.io/2016/09/26/Participa.html[Registro de nuevos miembros]
 
+== Teams
+
+Para mejorar resultados y poder cumplir nuestra mision como comunidad, nos hemos organizado en equipos, de acuerdo a nuestros talentos, para poder poder tener mayor productividad a cada proyecto o actividad que se desarrolle.
+Los equipos que están planteados son los siguientes:
+
+* Development Team.
+* Creative Team.
+* Womoz Team.
+* Translation Team.
+* mozTeach Team.
+
