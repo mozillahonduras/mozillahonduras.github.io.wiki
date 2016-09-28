@@ -9,5 +9,6 @@ Essentials:
 * https://mozillahonduras.github.io/[Nuestro sitio web Oficial - (version alpha)]
 
 Si eres nuevo y deseas unirte a nuestra comunidad, ingresa al siguiente link:
+
 * https://mozillahonduras.github.io/2016/09/26/Participa.html[Registro de nuevos miembros]
 
