@@ -1,13 +1,13 @@
-== The HubPress Wiki
+== mozilla Honduras Wiki
 
-Welcome to the hubpress.io wiki! You can find links to wiki pages on the side. 
+Bienvenido a la nuestra wiki, aquí podrás informarte de nuestros proyectos, actividades y plan operativo anual de la comunidad. 
 
 Essentials:
 
-* https://github.com/HubPress/hubpress.io/wiki/Getting-Started[Getting Started with HubPress]
+* mozillahonduras.wordpress.com[Nuestro blog en wordpress]
 
-* https://github.com/HubPress/hubpress.io/wiki/Posts[Creating, Saving, and (Un)Publishing Posts]
+* https://mozillahonduras.github.io/[Nuestro sitio web Oficial - (version alpha)]
 
-* https://github.com/HubPress/hubpress.io/wiki/Recommended-Practices[Recommended Practices for Writing in AsciiDoc]
+Si eres nuevo y deseas unirte a nuestra comunidad, ingresa al siguiente link:
+* https://mozillahonduras.github.io/2016/09/26/Participa.html[Registro de nuevos miembros]
 
-For info about writing in Asciidoc please refer to the http://asciidoctor.org/docs/[Asciidoctor docs] or to the actual http://www.methods.co.nz/asciidoc/userguide.html[Asciidoc User Guide.]
