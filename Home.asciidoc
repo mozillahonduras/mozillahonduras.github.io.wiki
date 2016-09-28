@@ -4,7 +4,7 @@ Bienvenido a la nuestra wiki, aquí podrás informarte de nuestros proyectos, ac
 
 Essentials:
 
-* mozillahonduras.wordpress.com[Nuestro blog en wordpress]
+* https://mozillahonduras.wordpress.com[Nuestro blog en wordpress]
 
 * https://mozillahonduras.github.io/[Nuestro sitio web Oficial - (version alpha)]
 
