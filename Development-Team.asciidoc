@@ -47,24 +47,3 @@ The following parameters are mandatory :
 . The following screen indicates you have correctly configured HubPress
 +
 image:http://hubpress.io/img/home-install.png[Install complete,300]
-
-== Administration Console
-
-The HubPress Administration Console is available at */hubpress*
-
-* `http://<username>.github.io/hubpress/` for GitHub Hosted blogs, or
-* `http://<username>.github.io/<repositoryName>/hubpress/` for Domain Hosted blogs.
-
-== Log Into the Administration Console
-
-image:http://hubpress.io/img/login.png[Install complete,300]
-
-Enter your GitHub credentials to log into HubPress Admin.
-
-Once you authenticate, a personal token is created for future calls from HubPress to the GitHub API.
-
-This is synchronized across all sessions of HubPress, so if you open the Administration Console on your PC and then your Tablet, the token is applicable to all devices.
-
-== Settings Page
-
-You can configure basic blog settings (such as CNAME and Pagination) and social media accounts you want to connect to your blog.
