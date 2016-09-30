@@ -3,12 +3,13 @@ El equipo de desarrollo de mozilla Honduras, se encargará de la infraestructura
 
 === Proyectos en desarrrollo.
 Aqui se enumeran y se describe cada proyecto que se esté desarrollando, con la siguiente información:
-=== Nombre del proyecto
-. Descripción y objetivo del proyecto.
-. Requisitos mínimos para poder colaborar con el proyecto.
-. Horas a la semana necesarias para colaborar.
-. Nombre e información de contacto de la persona que coordina el proyecto. 
- 
+=== Nombre del proyecto ===
+....
+* Descripción y objetivo del proyecto.
+* Requisitos mínimos para poder colaborar con el proyecto.
+* Horas a la semana necesarias para colaborar.
+* Nombre e información de contacto de la persona que coordina el proyecto. 
+.... 
 === Actividades/Eventos Próximos.
 
 == Training.
