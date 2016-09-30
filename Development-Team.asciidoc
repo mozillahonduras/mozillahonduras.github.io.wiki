@@ -1,6 +1,12 @@
 == Descripción
 El equipo de desarrollo de mozilla Honduras, se encargará de la infraestructura/desarrollo de la comunidad, emplea y coordina todos los proyectos y actividades relacionadas a las áreas de: Programación, Redes, Comunicación, soporte técnico, etc. 
 
+=== Proyectos en desarrrollo.
+Aqui se enumeran y se describen cada proyecto que se este desarrollando, con la siguiente información:
+    ==== Nombre del proyecto
+ 
+=== Actividades/Eventos Próximos.
+
 == Training.
 Con el objetivo de educar y fortalecer nuestras competencias laborales y personales, ponemos a tu disposición, una lista de enlaces a material técnico que pueda ayudarte en tu auto-formación.
 
