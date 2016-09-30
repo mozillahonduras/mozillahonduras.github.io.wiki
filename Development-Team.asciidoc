@@ -1,8 +1,10 @@
 == Descripción
-Click the Fork icon image:http://hubpress.io/img/fork-icon.png[Fork,80] to create a copy of this repository within your GitHub account.
+
 
 == Cursos Técnicos.
-If you have never used your GitHub Pages domain before, you can use this procedure to quickly set up HubPress. With this method, only a few steps are required to get HubPress deployed and ready for use.
+Si eres un principante y no sabes por donde comenzar con el desarrollo web o quieres reforzar ciertos conceptos, te invitamos a que te inscribas a estos cursos técnicos, de manera que puedas aprender a tu ritmo y si tienes dudas podamos ayudarte a resolverlas y puedas aportar a los futuros proyectos en desarrollo que tendremos.
+
+* https://miriadax.net/web/html5moocg[Desarrollo en HTML5, CSS y Javascript de Apps Web, Android, IOS... ,300]
 
 IMPORTANT: If you are currently using your `username.github.io` GitHub Pages domain for another project, or if you want to use a custom domain name, skip to the next procedure for instructions.
 
