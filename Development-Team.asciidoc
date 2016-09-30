@@ -1,13 +1,13 @@
 == Descripción
 El equipo de desarrollo de mozilla Honduras, se encargará de la infraestructura/desarrollo de la comunidad, emplea y coordina todos los proyectos y actividades relacionadas a las áreas de: Programación, Redes, Comunicación, soporte técnico, etc. 
 
-== Cursos Técnicos.
-Con el objetivo de educar y fortalecer nuestras competencias laborales y personales, ponemos a tu disposición, una lista de enlaces a material tecnico que pueda ayudarte en tu autoformación.
+== Training.
+Con el objetivo de educar y fortalecer nuestras competencias laborales y personales, ponemos a tu disposición, una lista de enlaces a material técnico que pueda ayudarte en tu auto-formación.
 
-Si eres un principante y no sabes por donde comenzar con el desarrollo web o quieres reforzar ciertos conceptos, te invitamos a que te inscribas a estos cursos técnicos, de manera que puedas aprender a tu ritmo y si tienes dudas podamos ayudarte a resolverlas y así puedas aportar a los futuros proyectos en desarrollo que tendremos.
+Si eres un principiante y no sabes por donde comenzar con el desarrollo web o quieres reforzar ciertos conceptos, te invitamos a que te inscribas a estos cursos técnicos, de manera que puedas aprender a tu ritmo y si tienes dudas podamos ayudarte a resolverlas y así puedas aportar a los futuros proyectos en desarrollo que tendremos.
 
 === Principiantes
-* https://miriadax.net/web/html5mooc[Desarrollo en HTML5, CSS y Javascript de Apps Web, Android, IOS...]
+* https://miriadax.net/web/html5mooc[Desarrollo en HTML5, CSS y Javascript de Apps Web, Android, IOS]
 
 === Intermedios - Avanzados
 * https://miriadax.net/web/javascript-node-js[Desarrollo de servicios en la nube con HTML5, Javascript y node.js]
