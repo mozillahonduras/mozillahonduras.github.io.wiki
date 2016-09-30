@@ -1,9 +1,9 @@
 = Development Team
 
-== Fork the repository
+== Descripción
 Click the Fork icon image:http://hubpress.io/img/fork-icon.png[Fork,80] to create a copy of this repository within your GitHub account.
 
-== Use the github.io domain
+== Cursos Técnicos.
 
 If you have never used your GitHub Pages domain before, you can use this procedure to quickly set up HubPress. With this method, only a few steps are required to get HubPress deployed and ready for use.
 
