@@ -8,7 +8,7 @@ Essentials:
 
 * https://mozillahonduras.github.io/[Nuestro sitio web Oficial - (version alpha)]
 
-*https://discourse.mozilla-community.org/c/communities/honduras[Foro mozilla Honduras]
+* https://discourse.mozilla-community.org/c/communities/honduras[Foro mozilla Honduras]
 
 Si eres nuevo y deseas unirte a nuestra comunidad, ingresa al siguiente link:
 
