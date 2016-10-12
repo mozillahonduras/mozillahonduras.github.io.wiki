@@ -19,6 +19,8 @@ Si eres un principiante y no sabes por donde comenzar con el desarrollo web o qu
 
 === Principiantes
 * https://miriadax.net/web/html5mooc[Desarrollo en HTML5, CSS y Javascript de Apps Web, Android, IOS]
+* https://www.youtube.com/playlist?list=PLM-Y_YQmMEqAedHjvY3_v7EfGfFCHXYHv[Curso de Javascript]
+* https://www.youtube.com/playlist?list=PLM-Y_YQmMEqCae2LNXpk7S6zCjiZQ3252[Curso de HTML & CSS]
 
 === Intermedios - Avanzados
 * https://miriadax.net/web/javascript-node-js[Desarrollo de servicios en la nube con HTML5, Javascript y node.js]
