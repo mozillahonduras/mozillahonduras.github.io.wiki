@@ -17,7 +17,7 @@ Si eres nuevo y deseas unirte a nuestra comunidad, ingresa al siguiente link:
 Para mejorar resultados y poder cumplir nuestra mision como comunidad, nos hemos organizado en equipos, de acuerdo a nuestros talentos, para poder poder tener mayor productividad a cada proyecto o actividad que se desarrolle.
 Los equipos que están planteados son los siguientes:
 
-* Development Team.
+* https://github.com/mozillahonduras/mozillahonduras.github.io/wiki/Development-Team[Development Team].
 * Creative Team.
 * Womoz Team.
 * Translation Team.
